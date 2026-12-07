@@ -714,9 +714,9 @@
       }
     },
     "BiLSTM + attention": {
-      "train_seconds": 4.0,
-      "epochs": 6,
-      "epochs_run": 10,
+      "train_seconds": 6.7,
+      "epochs": 11,
+      "epochs_run": 15,
       "params": 449732,
       "word_vocab": 677,
       "spacy_vector_coverage": 0.8563,
@@ -730,21 +730,29 @@
           4
         ],
         "dense": 128,
-        "dropout": 0.3,
-        "batch": 32,
-        "optimizer": "Adam lr=0.001",
-        "early_stopping": "val_loss, patience 4, best weights",
+        "dropout": {
+          "spatial_after_word_and_char_embeddings": 0.2,
+          "after_concatenation": 0.4,
+          "after_dense": 0.3
+        },
+        "batch": 64,
+        "optimizer": "Adam lr=0.0005",
+        "max_epochs": 20,
+        "early_stopping": "val_accuracy, patience 4, best weights",
+        "word_dropout": "before training, one copy of each training line with one random word removed (one-word lines not copied); no per-epoch dropout",
         "seed": 42
       },
+      "train_lines": 479,
+      "train_lines_after_augmentation": 933,
       "numpy_export_check": {
         "lines": 649,
         "same_category": 649,
-        "max_abs_prob_diff": 2.980232238769531e-07
+        "max_abs_prob_diff": 3.2782554626464844e-07
       },
       "moneydata_test": {
         "n": 69,
-        "accuracy": 0.3768,
-        "macro_f1": 0.1324,
+        "accuracy": 0.3913,
+        "macro_f1": 0.1452,
         "categories_averaged": [
           "Groceries",
           "Eating out",
@@ -761,7 +769,7 @@
             "support": 5
           },
           "Eating out": {
-            "f1": 0.5797,
+            "f1": 0.525,
             "support": 21
           },
           "Transport": {
@@ -777,7 +785,7 @@
             "support": 5
           },
           "Shopping": {
-            "f1": 0.3125,
+            "f1": 0.4545,
             "support": 14
           },
           "Health": {
@@ -785,15 +793,15 @@
             "support": 1
           },
           "Income": {
-            "f1": 0.1667,
+            "f1": 0.1818,
             "support": 9
           }
         }
       },
       "surge_ai_us": {
         "n": 353,
-        "accuracy": 0.238,
-        "macro_f1": 0.1329,
+        "accuracy": 0.2181,
+        "macro_f1": 0.1265,
         "categories_averaged": [
           "Groceries",
           "Eating out",
@@ -810,15 +818,15 @@
             "support": 45
           },
           "Eating out": {
-            "f1": 0.4,
+            "f1": 0.4093,
             "support": 91
           },
           "Transport": {
-            "f1": 0.0571,
+            "f1": 0.1875,
             "support": 23
           },
           "Subscriptions": {
-            "f1": 0.0476,
+            "f1": 0.0,
             "support": 41
           },
           "Bills": {
@@ -826,7 +834,7 @@
             "support": 46
           },
           "Shopping": {
-            "f1": 0.2816,
+            "f1": 0.193,
             "support": 48
           },
           "Health": {
@@ -834,15 +842,15 @@
             "support": 27
           },
           "Income": {
-            "f1": 0.2769,
+            "f1": 0.2222,
             "support": 32
           }
         }
       },
       "ryanward_au": {
         "n": 226,
-        "accuracy": 0.4292,
-        "macro_f1": 0.1605,
+        "accuracy": 0.5487,
+        "macro_f1": 0.1766,
         "categories_averaged": [
           "Groceries",
           "Eating out",
@@ -857,11 +865,11 @@
             "support": 13
           },
           "Eating out": {
-            "f1": 0.7132,
+            "f1": 0.7907,
             "support": 145
           },
           "Transport": {
-            "f1": 0.0678,
+            "f1": 0.069,
             "support": 54
           },
           "Subscriptions": {
@@ -873,7 +881,7 @@
             "support": 7
           },
           "Income": {
-            "f1": 0.1818,
+            "f1": 0.2,
             "support": 6
           }
         }
@@ -882,8 +890,8 @@
     "Ensemble (BiLSTM + TF-IDF)": {
       "moneydata_test": {
         "n": 69,
-        "accuracy": 0.4058,
-        "macro_f1": 0.2692,
+        "accuracy": 0.4493,
+        "macro_f1": 0.2832,
         "categories_averaged": [
           "Groceries",
           "Eating out",
@@ -900,7 +908,7 @@
             "support": 5
           },
           "Eating out": {
-            "f1": 0.5818,
+            "f1": 0.5758,
             "support": 21
           },
           "Transport": {
@@ -916,7 +924,7 @@
             "support": 5
           },
           "Shopping": {
-            "f1": 0.3333,
+            "f1": 0.4516,
             "support": 14
           },
           "Health": {
@@ -931,8 +939,8 @@
       },
       "surge_ai_us": {
         "n": 353,
-        "accuracy": 0.3116,
-        "macro_f1": 0.2154,
+        "accuracy": 0.3059,
+        "macro_f1": 0.2166,
         "categories_averaged": [
           "Groceries",
           "Eating out",
@@ -949,23 +957,23 @@
             "support": 45
           },
           "Eating out": {
-            "f1": 0.5054,
+            "f1": 0.5123,
             "support": 91
           },
           "Transport": {
-            "f1": 0.1379,
+            "f1": 0.2759,
             "support": 23
           },
           "Subscriptions": {
-            "f1": 0.1739,
+            "f1": 0.0909,
             "support": 41
           },
           "Bills": {
-            "f1": 0.1961,
+            "f1": 0.12,
             "support": 46
           },
           "Shopping": {
-            "f1": 0.292,
+            "f1": 0.2467,
             "support": 48
           },
           "Health": {
@@ -973,15 +981,15 @@
             "support": 27
           },
           "Income": {
-            "f1": 0.4176,
+            "f1": 0.4872,
             "support": 32
           }
         }
       },
       "ryanward_au": {
         "n": 226,
-        "accuracy": 0.4115,
-        "macro_f1": 0.2867,
+        "accuracy": 0.4823,
+        "macro_f1": 0.2329,
         "categories_averaged": [
           "Groceries",
           "Eating out",
@@ -996,11 +1004,11 @@
             "support": 13
           },
           "Eating out": {
-            "f1": 0.6914,
+            "f1": 0.7158,
             "support": 145
           },
           "Transport": {
-            "f1": 0.0656,
+            "f1": 0.0667,
             "support": 54
           },
           "Subscriptions": {
@@ -1008,11 +1016,11 @@
             "support": 1
           },
           "Bills": {
-            "f1": 0.6667,
+            "f1": 0.2222,
             "support": 7
           },
           "Income": {
-            "f1": 0.1538,
+            "f1": 0.25,
             "support": 6
           }
         }
@@ -1024,8 +1032,8 @@
       "how": "mean of A ensemble and B ensemble class probabilities",
       "moneydata_test": {
         "n": 69,
-        "accuracy": 0.5652,
-        "macro_f1": 0.4694,
+        "accuracy": 0.5797,
+        "macro_f1": 0.4739,
         "categories_averaged": [
           "Groceries",
           "Eating out",
@@ -1042,7 +1050,7 @@
             "support": 5
           },
           "Eating out": {
-            "f1": 0.7826,
+            "f1": 0.7755,
             "support": 21
           },
           "Transport": {
@@ -1058,7 +1066,7 @@
             "support": 5
           },
           "Shopping": {
-            "f1": 0.4571,
+            "f1": 0.5,
             "support": 14
           },
           "Health": {
@@ -1073,8 +1081,8 @@
       },
       "surge_ai_us": {
         "n": 353,
-        "accuracy": 0.4646,
-        "macro_f1": 0.4393,
+        "accuracy": 0.4249,
+        "macro_f1": 0.4087,
         "categories_averaged": [
           "Groceries",
           "Eating out",
@@ -1087,43 +1095,43 @@
         ],
         "per_category": {
           "Groceries": {
-            "f1": 0.2,
+            "f1": 0.1724,
             "support": 45
           },
           "Eating out": {
-            "f1": 0.6203,
+            "f1": 0.566,
             "support": 91
           },
           "Transport": {
-            "f1": 0.2979,
+            "f1": 0.3182,
             "support": 23
           },
           "Subscriptions": {
-            "f1": 0.6835,
+            "f1": 0.6753,
             "support": 41
           },
           "Bills": {
-            "f1": 0.5405,
+            "f1": 0.3824,
             "support": 46
           },
           "Shopping": {
-            "f1": 0.3187,
+            "f1": 0.2857,
             "support": 48
           },
           "Health": {
-            "f1": 0.2162,
+            "f1": 0.2222,
             "support": 27
           },
           "Income": {
-            "f1": 0.6377,
+            "f1": 0.6471,
             "support": 32
           }
         }
       },
       "ryanward_au": {
         "n": 226,
-        "accuracy": 0.385,
-        "macro_f1": 0.3278,
+        "accuracy": 0.4469,
+        "macro_f1": 0.3713,
         "categories_averaged": [
           "Groceries",
           "Eating out",
@@ -1134,19 +1142,19 @@
         ],
         "per_category": {
           "Groceries": {
-            "f1": 0.08,
+            "f1": 0.087,
             "support": 13
           },
           "Eating out": {
-            "f1": 0.6055,
+            "f1": 0.6751,
             "support": 145
           },
           "Transport": {
-            "f1": 0.24,
+            "f1": 0.2466,
             "support": 54
           },
           "Subscriptions": {
-            "f1": 0.5,
+            "f1": 0.6667,
             "support": 1
           },
           "Bills": {
@@ -1154,7 +1162,7 @@
             "support": 7
           },
           "Income": {
-            "f1": 0.2963,
+            "f1": 0.3077,
             "support": 6
           }
         }

@@ -50,10 +50,27 @@ F1_CONVENTION = ("macro F1 = unweighted mean of per-category F1 over the categor
                  "Ryan Ward AU has no Shopping or Health rows, so it averages 6.")
 
 # BiLSTM settings: architecture as the synthetic model (read from its weights,
-# 1,067,432 params with a 2,736-word vocab). Training settings were not kept
-# with the old weights; these are the ones used here.
+# 1,067,432 params with a 2,736-word vocab). Training settings as in the
+# original project: Adam 5e-4, batch 64, up to 20 epochs, early stopping on
+# val accuracy (patience 4, best weights), seed 42; spatial dropout 0.2 after
+# the embeddings, dropout 0.4 after concatenation, Dense 128 ReLU, dropout 0.3;
+# word-dropout augmentation (one copy per line, one word removed, made once).
 UNITS, ATT, CHAR_DIM, FILTERS, KERNEL, DENSE = 64, 64, 32, 128, 4, 128
-DROPOUT, BATCH, MAX_EPOCHS, PATIENCE, LR = 0.3, 32, 40, 4, 1e-3
+SPATIAL_DROPOUT, CONCAT_DROPOUT, DENSE_DROPOUT = 0.2, 0.4, 0.3
+BATCH, MAX_EPOCHS, PATIENCE, LR = 64, 20, 4, 5e-4
+
+
+def word_dropout(texts, labels, rng):
+    """Before training: add ONE copy of each line with one random word removed.
+    One-word lines are not copied."""
+    xs, ys = list(texts), list(labels)
+    for t, y in zip(texts, labels):
+        words = t.split()
+        if len(words) > 1:
+            drop = int(rng.integers(len(words)))
+            xs.append(" ".join(words[:drop] + words[drop + 1:]))
+            ys.append(y)
+    return xs, ys
 
 
 # ------------------------------------------------------------------ data
@@ -129,15 +146,17 @@ def build_bilstm(word_matrix, n_chars):
     x = layers.Embedding(word_matrix.shape[0], word_matrix.shape[1], mask_zero=True,
                          trainable=False, name="word_emb",
                          embeddings_initializer=keras.initializers.Constant(word_matrix))(w_in)
+    x = layers.SpatialDropout1D(SPATIAL_DROPOUT, name="word_spatial_dropout")(x)
     h = layers.Bidirectional(layers.LSTM(UNITS, return_sequences=True), name="bilstm")(x)
     ctx = Attention(name="att")(h)
     c = layers.Embedding(n_chars, CHAR_DIM, name="char_emb")(c_in)
+    c = layers.SpatialDropout1D(SPATIAL_DROPOUT, name="char_spatial_dropout")(c)
     c = layers.Conv1D(FILTERS, KERNEL, padding="same", activation="relu", name="conv")(c)
     c = layers.GlobalMaxPooling1D()(c)
     z = layers.Concatenate()([ctx, c])
-    z = layers.Dropout(DROPOUT)(z)
+    z = layers.Dropout(CONCAT_DROPOUT)(z)
     z = layers.Dense(DENSE, activation="relu", name="d1")(z)
-    z = layers.Dropout(DROPOUT)(z)
+    z = layers.Dropout(DENSE_DROPOUT)(z)
     out = layers.Dense(len(CATEGORIES), activation="softmax", name="out")(z)
     model = keras.Model([w_in, c_in], out)
     model.compile(keras.optimizers.Adam(LR), "sparse_categorical_crossentropy",
@@ -259,13 +278,20 @@ def main():
 
     yid = lambda y: np.array([CATEGORIES.index(c) for c in y])  # noqa: E731
     model = build_bilstm(wm, len(char_vocab))
+    # word-dropout augmentation, made once before training (vocab is from the
+    # original lines; the copies only remove words, so they add none)
+    xaug, yaug = word_dropout(xtr, ytr, np.random.default_rng(SEED))
+    print(f"training lines: {len(xtr)} + {len(xaug) - len(xtr)} copies = {len(xaug)}")
+
     t0 = time.time()
-    hist = model.fit(enc(xtr), yid(ytr), batch_size=BATCH, epochs=MAX_EPOCHS, verbose=2,
+    hist = model.fit(enc(xaug), yid(yaug), batch_size=BATCH, shuffle=True,
+                     epochs=MAX_EPOCHS, verbose=2,
                      validation_data=(enc(part["val"].text.tolist()), yid(part["val"].label.tolist())),
                      callbacks=[keras.callbacks.EarlyStopping(
-                         monitor="val_loss", patience=PATIENCE, restore_best_weights=True)])
+                         monitor="val_accuracy", mode="max", patience=PATIENCE,
+                         restore_best_weights=True)])
     nn_secs = time.time() - t0
-    best_epoch = int(np.argmin(hist.history["val_loss"])) + 1
+    best_epoch = int(np.argmax(hist.history["val_accuracy"])) + 1
 
     model.save(out / "models" / "bilstm_attention.keras")
     export_npz(model, word_vocab, char_vocab, out / "models" / "bilstm_attention.npz")
@@ -290,10 +316,18 @@ def main():
             "settings": {"embeddings": "spaCy en_core_web_md 300-d, frozen, padding masked "
                                        "in the BiLSTM", "lstm_units": UNITS,
                          "attention": ATT, "char_dim": CHAR_DIM, "conv": [FILTERS, KERNEL],
-                         "dense": DENSE, "dropout": DROPOUT, "batch": BATCH,
-                         "optimizer": f"Adam lr={LR}",
-                         "early_stopping": f"val_loss, patience {PATIENCE}, best weights",
+                         "dense": DENSE,
+                         "dropout": {"spatial_after_word_and_char_embeddings": SPATIAL_DROPOUT,
+                                     "after_concatenation": CONCAT_DROPOUT,
+                                     "after_dense": DENSE_DROPOUT},
+                         "batch": BATCH, "optimizer": f"Adam lr={LR}",
+                         "max_epochs": MAX_EPOCHS,
+                         "early_stopping": f"val_accuracy, patience {PATIENCE}, best weights",
+                         "word_dropout": "before training, one copy of each training line "
+                                         "with one random word removed (one-word lines "
+                                         "not copied); no per-epoch dropout",
                          "seed": SEED},
+            "train_lines": len(xtr), "train_lines_after_augmentation": len(xaug),
             "numpy_export_check": check,
             **run("B bilstm", np_p)},
         "Ensemble (BiLSTM + TF-IDF)": run("B ens", lambda x: (base_p(x) + np_p(x)) / 2),
