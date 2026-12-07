@@ -1,0 +1,8 @@
+# Only what the live app needs (no TensorFlow, training, plotting or spaCy).
+# The BiLSTM runs in NumPy (backend/numpy_bilstm.py), so the server fits in 512 MB.
+# scikit-learn and numpy are the versions the models were trained and tested with.
+scikit-learn==1.9.1
+numpy==2.5.5
+joblib==1.6.0
+fastapi==0.165.2
+uvicorn==0.55.0

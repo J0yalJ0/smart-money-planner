@@ -1,0 +1,104 @@
+/* Fixed full-screen photo behind the whole app + hero text. */
+:root {
+  --hero-accent: #F2B84B;   /* coin gold */
+  --hero-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+/* ---------- Background photo (fixed, behind everything) ---------- */
+.bgphoto {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  background: #0b0b0b;
+}
+.bgphoto__media {
+  position: absolute;
+  inset: -8% 0;               /* bleed so the parallax drift never shows a gap */
+  transform: translate3d(0, 0, 0) scale(1.1);
+  will-change: transform;
+}
+.bgphoto__media picture { position: absolute; inset: 0; }
+.bgphoto__img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  display: block;
+}
+.bgphoto__img--mono { filter: grayscale(1) contrast(1.1); }   /* static, never animated */
+.bgphoto__img--color {
+  opacity: 0;
+  transition: opacity 1.6s ease 0.3s;
+  will-change: opacity;
+}
+/* Dark wash so glass widgets and text stay readable */
+.bgphoto__overlay {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(5, 8, 14, 0.35) 0%, rgba(5, 8, 14, 0.7) 70%),
+    linear-gradient(180deg, rgba(5, 8, 14, 0.55) 0%, rgba(5, 8, 14, 0.6) 50%, rgba(5, 8, 14, 0.8) 100%);
+}
+.bgphoto__credit {
+  position: fixed; right: 14px; bottom: 10px; z-index: 1;
+  margin: 0;
+  font-size: 11px; letter-spacing: 0.03em;
+  color: rgba(255, 255, 255, 0.6);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+.bgphoto__credit a { color: rgba(255, 255, 255, 0.8); }
+
+/* ---------- Hero text ---------- */
+.hero {
+  max-width: 1240px;
+  margin: 0 auto;
+  min-height: 52vh;
+  padding: clamp(56px, 10vh, 120px) 24px 8px;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  color: #fff;
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
+}
+.hero__kicker {
+  display: flex; align-items: center; gap: 14px;
+  margin: 0 0 20px;
+  font-size: 13px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--hero-accent);
+}
+.hero__rule { display: block; width: 56px; height: 3px; background: var(--hero-accent); border-radius: 2px; }
+.hero__heading {
+  font-family: var(--hero-serif);
+  font-weight: 500;
+  font-size: clamp(2.6rem, 6.5vw, 5.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  margin: 0 0 clamp(18px, 3vh, 32px);
+  max-width: 12ch;
+}
+.hero__text {
+  font-size: clamp(1.05rem, 1.3vw, 1.2rem);
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 36rem;
+  margin: 0;
+}
+
+/* Reveal */
+.hero-reveal {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition:
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0ms),
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1) var(--d, 0ms);
+}
+.hero-reveal.is-visible { opacity: 1; transform: none; }
+
+@media (max-width: 700px) {
+  .bgphoto__media { inset: -5% 0; }
+  .hero { min-height: 44vh; }
+}
+
+/* Reduced motion: no zoom, no drift, no fades, full colour */
+@media (prefers-reduced-motion: reduce) {
+  .bgphoto__media { transform: none !important; inset: 0; transition: none !important; }
+  .bgphoto__img--color { opacity: 1; transition: none; }
+  .hero-reveal { opacity: 1; transform: none; transition: none; }
+}
