@@ -2,3 +2,6 @@
 **/__pycache__
 frontend/node_modules
 frontend/dist
+
+# experiments, not part of the live app
+results/moneydata_experiments

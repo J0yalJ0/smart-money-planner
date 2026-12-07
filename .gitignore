@@ -4,3 +4,7 @@ node_modules/
 frontend/dist/
 backend/state.json
 backend/states/
+
+# third-party test sets (no licence / MIT): download, see data/README.md
+data/surgeai_us.csv
+data/ryanward_au.csv

@@ -1,0 +1,10 @@
+experiment,model,moneydata_test,surge_ai_us,ryanward_au
+A,TF-IDF + LogReg,0.4607,0.4006,0.2422
+A,BiLSTM + attention,0.3753,0.3658,0.2336
+A,Ensemble (BiLSTM + TF-IDF),0.3885,0.4066,0.2345
+B,TF-IDF + LogReg,0.2585,0.2619,0.2839
+B,BiLSTM + attention,0.1324,0.1329,0.1605
+B,Ensemble (BiLSTM + TF-IDF),0.2692,0.2154,0.2867
+D,Ensemble A + B,0.4694,0.4393,0.3278
+E,MiniLM + LogReg,0.4277,0.2398,0.3986
+E2,MiniLM + LogReg (MoneyData + Surge US),0.4325,,0.3056
