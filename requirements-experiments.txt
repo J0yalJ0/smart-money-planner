@@ -1,0 +1,11 @@
+# Experiments only (src/train_moneydata.py, src/experiments_de.py), on top of requirements-app.txt.
+# Plus: python -m spacy download en_core_web_md
+-r requirements-app.txt
+keras==3.16.0
+openpyxl==3.1.5
+pandas==3.1.2
+sentence-transformers==6.3.0
+spacy==3.8.18
+tensorflow==2.22.0
+torch==2.15.0
+transformers==5.27.0

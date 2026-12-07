@@ -1,0 +1,622 @@
+text,label,rows,conflict,example,merchant,split
+0 degrees,Eating out,3,False,200 DEGREES,degrees,train
+0 k,Eating out,3,False,31K,k,test
+0 miles,Eating out,1,False,4500 MILES,miles,train
+0 th element,Eating out,1,False,13th Element,th,train
+abayomi adams,Income,5,False,ABAYOMI ADAMS,abayomi,train
+abn amro,Transport,5,False,ABN-AMRO,abn,train
+account fee,Bills,33,False,ACCOUNT FEE,account,train
+activatorme,Shopping,1,False,ACTIVATORME,activatorme,train
+adi pro leak ltd,Shopping,1,False,ADI PRO LEAK LTD,adi,train
+airmaro g b i,Transport,1,False,AIRMARO G.B I,airmaro,train
+aladdins bikes,Shopping,3,False,ALADDINS BIKES,aladdins,train
+aldi,Groceries,1,False,ALDI,aldi,train
+alegro setubal p 0,Shopping,1,False,Alegro Setubal-P1,alegro,train
+alharbi m,Income,1,False,ALHARBI M,alharbi,train
+amazon co uk,Shopping,14,False,Amazon.co.uk,amazon,train
+amazon co uk 0 av,Shopping,1,False,Amazon.co.uk*072AV,amazon,train
+amazon co uk 0 b 0,Shopping,1,False,Amazon.co.uk*255B9,amazon,train
+amazon co uk 0 c 0 av,Shopping,1,False,Amazon.co.uk*7C4AV,amazon,train
+amazon co uk 0 d 0 k 0,Shopping,1,False,Amazon.co.uk*1D3K4,amazon,train
+amazon co uk 0 de,Shopping,1,False,AMAZON.CO.UK*921DE,amazon,train
+amazon co uk 0 g 0 ao,Shopping,1,False,Amazon.co.uk*2G8AO,amazon,train
+amazon co uk 0 g 0 k 0,Shopping,1,False,Amazon.co.uk*2G6K0,amazon,train
+amazon co uk 0 hj,Shopping,1,False,Amazon.co.uk*834HJ,amazon,train
+amazon co uk 0 j 0 b 0,Shopping,1,False,Amazon.co.uk*8J9B3,amazon,train
+amazon co uk 0 l 0 p 0,Shopping,1,False,AMAZON.CO.UK*8L7P1,amazon,train
+amazon co uk 0 l 0 wg,Shopping,1,False,Amazon.co.uk*4L6WG,amazon,train
+amazon co uk 0 lq,Shopping,1,False,AMAZON.CO.UK*425LQ,amazon,train
+amazon co uk 0 n 0,Shopping,1,False,Amazon.co.uk*228N1,amazon,train
+amazon co uk 0 p 0 a,Shopping,1,False,Amazon.co.uk*2P60A,amazon,train
+amazon co uk 0 p 0 k 0,Shopping,1,False,Amazon.co.uk*2P3K6,amazon,train
+amazon co uk 0 p 0 yw,Shopping,1,False,AMAZON.CO.UK*0P5YW,amazon,train
+amazon co uk 0 py,Shopping,1,False,Amazon.co.uk*200PY,amazon,train
+amazon co uk 0 r 0 c,Shopping,1,False,Amazon.co.uk*7R62C,amazon,train
+amazon co uk 0 rj,Shopping,1,False,Amazon.co.uk*255RJ,amazon,train
+amazon co uk 0 s 0,Shopping,2,False,Amazon.co.uk*259S0,amazon,train
+amazon co uk 0 t 0 uu,Shopping,1,False,Amazon.co.uk*8T0UU,amazon,train
+amazon co uk 0 u,Shopping,1,False,Amazon.co.uk*2159U,amazon,train
+amazon co uk 0 ug,Shopping,1,False,Amazon.co.uk*257UG,amazon,train
+amazon co uk 0 v 0 g 0,Shopping,1,False,AMAZON.CO.UK*7V4G4,amazon,train
+amazon co uk 0 vm,Shopping,1,False,Amazon.co.uk*284VM,amazon,train
+amazon co uk 0 x 0 a 0,Shopping,1,False,Amazon.co.uk*2X6A1,amazon,train
+amazon co uk 0 x 0 df,Shopping,1,False,Amazon.co.uk*2X4DF,amazon,train
+amazon co uk 0 x 0 yi,Shopping,1,False,Amazon.co.uk*2X7YI,amazon,train
+amazon co uk 0 y 0 sx,Shopping,1,False,Amazon.co.uk*2Y0SX,amazon,train
+amazon co uk 0 z 0 t 0,Shopping,1,False,AMAZON.CO.UK*6Z8T6,amazon,train
+amazon co uk 0 zd,Shopping,1,False,Amazon.co.uk*840ZD,amazon,train
+amazon co uk aj 0 iw,Shopping,1,False,Amazon.co.uk*AJ1IW,amazon,train
+amazon co uk amazo,Shopping,1,False,AMAZON.CO.UK AMAZO,amazon,train
+amazon co uk bv 0 u,Shopping,1,False,Amazon.co.uk*BV22U,amazon,train
+amazon co uk bz 0 xp,Shopping,1,False,AMAZON.CO.UK*BZ9XP,amazon,train
+amazon co uk cm 0 e,Shopping,1,False,Amazon.co.uk*CM96E,amazon,train
+amazon co uk cq 0 lw,Shopping,1,False,AMAZON.CO.UK*CQ7LW,amazon,train
+amazon co uk ee 0 sk,Shopping,1,False,Amazon.co.uk*EE5SK,amazon,train
+amazon co uk ez 0 kj,Shopping,1,False,Amazon.co.uk*EZ8KJ,amazon,train
+amazon co uk gf 0 ux,Shopping,1,False,AMAZON.CO.UK*GF4UX,amazon,train
+amazon co uk hr 0 bi,Shopping,1,False,AMAZON.CO.UK*HR2BI,amazon,train
+amazon co uk i 0,Shopping,1,False,Amazon.co.uk*I0899,amazon,train
+amazon co uk jx 0 j,Shopping,1,False,AMAZON.CO.UK*JX94J,amazon,train
+amazon co uk jx 0 r,Shopping,1,False,AMAZON.CO.UK*JX79R,amazon,train
+amazon co uk k 0 lk,Shopping,1,False,Amazon.co.uk*K27LK,amazon,train
+amazon co uk ks 0 r 0,Shopping,1,False,Amazon.co.uk*KS7R7,amazon,train
+amazon co uk m 0,Shopping,1,False,AMAZON.CO.UK*M7959,amazon,train
+amazon co uk m 0 a 0,Shopping,1,False,Amazon.co.uk*M40A6,amazon,train
+amazon co uk m 0 an,Shopping,1,False,AMAZON.CO.UK*M83AN,amazon,train
+amazon co uk m 0 aq,Shopping,1,False,AMAZON.CO.UK*M44AQ,amazon,train
+amazon co uk m 0 ar,Shopping,1,False,Amazon.co.uk*M60AR,amazon,train
+amazon co uk m 0 b,Shopping,1,False,AMAZON.CO.UK*M050B,amazon,train
+amazon co uk m 0 c 0,Shopping,1,False,Amazon.co.uk*M73C5,amazon,train
+amazon co uk m 0 cb,Shopping,1,False,Amazon.co.uk*M78CB,amazon,train
+amazon co uk m 0 d 0,Shopping,1,False,Amazon.co.uk*M60D5,amazon,train
+amazon co uk m 0 eg,Shopping,1,False,AMAZON.CO.UK*M46EG,amazon,train
+amazon co uk m 0 fo,Shopping,1,False,Amazon.co.uk*M62FO,amazon,train
+amazon co uk m 0 h,Shopping,1,False,Amazon.co.uk*M703H,amazon,train
+amazon co uk m 0 if,Shopping,1,False,AMAZON.CO.UK*M74IF,amazon,train
+amazon co uk m 0 ir,Shopping,1,False,AMAZON.CO.UK*M75IR,amazon,train
+amazon co uk m 0 n,Shopping,1,False,AMAZON.CO.UK*M005N,amazon,train
+amazon co uk m 0 n 0,Shopping,1,False,Amazon.co.uk*M88N5,amazon,train
+amazon co uk m 0 q 0,Shopping,1,False,Amazon.co.uk*M23Q2,amazon,train
+amazon co uk m 0 r 0,Shopping,1,False,Amazon.co.uk*M64R1,amazon,train
+amazon co uk m 0 uy,Shopping,1,False,AMAZON.CO.UK*M83UY,amazon,train
+amazon co uk m 0 x,Shopping,1,False,Amazon.co.uk*M768X,amazon,train
+amazon co uk ma 0 pv,Shopping,1,False,Amazon.co.uk*MA0PV,amazon,train
+amazon co uk mc 0 d,Shopping,1,False,AMAZON.CO.UK*MC22D,amazon,train
+amazon co uk mf 0 lv,Shopping,1,False,Amazon.co.uk*MF1LV,amazon,train
+amazon co uk mh 0,Shopping,1,False,AMAZON.CO.UK*MH023,amazon,train
+amazon co uk mi 0 qa,Shopping,1,False,AMAZON.CO.UK*MI5QA,amazon,train
+amazon co uk mi 0 r,Shopping,1,False,Amazon.co.uk*MI64R,amazon,train
+amazon co uk mj 0,Shopping,1,False,AMAZON.CO.UK*MJ513,amazon,train
+amazon co uk mk 0,Shopping,2,False,Amazon.co.uk*MK585,amazon,train
+amazon co uk mk 0 e,Shopping,1,False,Amazon.co.uk*MK78E,amazon,train
+amazon co uk mk 0 gt,Shopping,1,False,AMAZON.CO.UK*MK3GT,amazon,train
+amazon co uk mk 0 j 0,Shopping,1,False,AMAZON.CO.UK*MK9J0,amazon,train
+amazon co uk mk 0 x,Shopping,1,False,AMAZON.CO.UK*MK65X,amazon,train
+amazon co uk mk 0 z,Shopping,1,False,AMAZON.CO.UK*MK74Z,amazon,train
+amazon co uk mm 0 f,Shopping,1,False,Amazon.co.uk*MM61F,amazon,train
+amazon co uk mm 0 j 0,Shopping,1,False,AMAZON.CO.UK*MM4J6,amazon,train
+amazon co uk mm 0 l,Shopping,1,False,Amazon.co.uk*MM82L,amazon,train
+amazon co uk mm 0 or,Shopping,1,False,Amazon.co.uk*MM0OR,amazon,train
+amazon co uk mn 0 f,Shopping,1,False,Amazon.co.uk*MN59F,amazon,train
+amazon co uk mn 0 ls,Shopping,1,False,AMAZON.CO.UK*MN6LS,amazon,train
+amazon co uk mn 0 v 0,Shopping,1,False,AMAZON.CO.UK*MN9V3,amazon,train
+amazon co uk mn 0 zf,Shopping,1,False,Amazon.co.uk*MN9ZF,amazon,train
+amazon co uk mo 0 vx,Shopping,1,False,Amazon.co.uk*MO5VX,amazon,train
+amazon co uk mu 0,Shopping,1,False,AMAZON.CO.UK*MU384,amazon,train
+amazon co uk mv 0 u 0,Shopping,2,False,Amazon.co.uk*MV5U4,amazon,train
+amazon co uk mv 0 ug,Shopping,1,False,AMAZON.CO.UK*MV8UG,amazon,train
+amazon co uk mv 0 zd,Shopping,1,False,AMAZON.CO.UK*MV3ZD,amazon,train
+amazon co uk mw 0 g 0,Shopping,1,False,AMAZON.CO.UK*MW8G9,amazon,train
+amazon co uk my 0 nw,Shopping,1,False,AMAZON.CO.UK*MY0NW,amazon,train
+amazon co uk mz 0,Shopping,1,False,Amazon.co.uk*MZ275,amazon,train
+amazon co uk mz 0 t 0,Shopping,1,False,AMAZON.CO.UK*MZ3T6,amazon,train
+amazon co uk os 0 eb,Shopping,1,False,Amazon.co.uk*OS1EB,amazon,train
+amazon co uk pr 0 tb,Shopping,1,False,AMAZON.CO.UK*PR1TB,amazon,train
+amazon co uk pu 0 ot,Shopping,1,False,Amazon.co.uk*PU3OT,amazon,train
+amazon co uk rj 0 r 0,Shopping,1,False,Amazon.co.uk*RJ1R7,amazon,train
+amazon co uk se 0 im,Shopping,1,False,Amazon.co.uk*SE9IM,amazon,train
+amazon co uk st 0 ze,Shopping,1,False,Amazon.co.uk*ST7ZE,amazon,train
+amazon co uk tu 0 do,Shopping,1,False,AMAZON.CO.UK*TU7DO,amazon,train
+amazon co uk uk 0 ka,Shopping,1,False,Amazon.co.uk*UK1KA,amazon,train
+amazon co uk vk 0 in,Shopping,1,False,Amazon.co.uk*VK6IN,amazon,train
+amazon co uk vm 0 gg,Shopping,1,False,Amazon.co.uk*VM9GG,amazon,train
+amazon co uk w 0 ct,Shopping,1,False,Amazon.co.uk*W52CT,amazon,train
+amazon co uk w 0 xu,Shopping,1,False,Amazon.co.uk*W99XU,amazon,train
+amazon co uk ws 0 fs,Shopping,1,False,AMAZON.CO.UK*WS0FS,amazon,train
+amazon co uk xb 0 uv,Shopping,1,False,Amazon.co.uk*XB9UV,amazon,train
+amazon co uk xs 0 va,Shopping,1,False,Amazon.co.uk*XS1VA,amazon,train
+amazon co uk y 0 vw,Shopping,1,False,Amazon.co.uk*Y39VW,amazon,train
+amazon co uk z 0 p,Shopping,1,False,AMAZON.CO.UK*Z401P,amazon,train
+amazon de payments,Shopping,1,False,AMAZON.DE PAYMENTS,amazon,train
+amazon eu amazon c,Shopping,16,False,AMAZON EU AMAZON.C,amazon,train
+amazon mktplace pm,Shopping,16,False,AMAZON MKTPLACE PM,amazon,train
+amazon mktplce eu,Shopping,4,False,Amazon *Mktplce EU,amazon,train
+amazon prime,Subscriptions,2,False,Amazon Prime,amazon,train
+amazon prime 0 s 0 e,Subscriptions,1,False,Amazon Prime*2S40E,amazon,train
+amazon prime 0 x 0,Subscriptions,1,False,Amazon Prime*2X250,amazon,train
+amazon prime mm 0,Subscriptions,1,False,Amazon Prime*MM728,amazon,train
+amazon prime mw 0 k,Subscriptions,1,False,Amazon Prime*MW23K,amazon,train
+amazon svcs eu uk,Shopping,41,False,AMAZON SVCS EU-UK,amazon,train
+amazon svcs europe,Shopping,27,False,Amazon Svcs Europe,amazon,train
+amazon uk marketpl,Shopping,420,False,Amazon UK Marketpl,amazon,train
+amazon uk prime am,Subscriptions,1,False,AMAZON UK PRIME AM,amazon,train
+amazon uk retail,Shopping,104,False,Amazon UK Retail,amazon,train
+amazon uk retail a,Shopping,37,False,AMAZON UK RETAIL A,amazon,train
+amtrak 0,Transport,1,False,AMTRAK  292795,amtrak,train
+amzn mktp uk,Shopping,20,False,AMZN Mktp UK,amazon,train
+amzn mktp uk amazo,Shopping,4,False,AMZN MKTP UK AMAZO,amazon,train
+amzn mktp uk m 0,Shopping,1,False,AMZN Mktp UK*M2882,amazon,train
+amzn mktp uk m 0 hn,Shopping,1,False,AMZN Mktp UK*M85HN,amazon,train
+amzn mktp uk m 0 i,Shopping,1,False,AMZN Mktp UK*M635I,amazon,train
+amzn mktp uk m 0 v,Shopping,1,False,AMZN MKTP UK*M849V,amazon,train
+amzn mktp uk mi 0 a,Shopping,1,False,AMZN Mktp UK*MI93A,amazon,train
+amzn mktp uk mi 0 bz,Shopping,1,False,AMZN Mktp UK*MI3BZ,amazon,train
+amzn mktp uk mi 0 cc,Shopping,1,False,AMZN MKTP UK*MI4CC,amazon,train
+amzn mktp uk mi 0 ed,Shopping,1,False,AMZN MKTP UK*MI4ED,amazon,train
+amzn mktp uk mi 0 rp,Shopping,1,False,AMZN Mktp UK*MI5RP,amazon,train
+amzn mktp uk mi 0 s,Shopping,1,False,AMZN Mktp UK*MI47S,amazon,train
+amzn mktp uk mi 0 tu,Shopping,1,False,AMZN Mktp UK*MI5TU,amazon,train
+amzn mktp uk mn 0 h 0,Shopping,1,False,AMZN MKTP UK*MN1H1,amazon,train
+amzn mktp uk mn 0 n,Shopping,1,False,AMZN MKTP UK*MN36N,amazon,train
+amzn mktp uk mw 0 f 0,Shopping,1,False,AMZN MKTP UK*MW1F6,amazon,train
+amzn mktp uk mw 0 gi,Shopping,1,False,AMZN MKTP UK*MW4GI,amazon,train
+amzn mktp uk mw 0 j 0,Shopping,1,False,AMZN Mktp UK*MW6J9,amazon,train
+amzn mktp uk mw 0 n 0,Shopping,1,False,AMZN Mktp UK*MW0N1,amazon,train
+amzn mktp uk mw 0 pn,Shopping,1,False,AMZN Mktp UK*MW8PN,amazon,train
+amzn mktp uk mw 0 r,Shopping,1,False,AMZN Mktp UK*MW55R,amazon,train
+amzn mktp uk mw 0 u 0,Shopping,1,False,AMZN Mktp UK*MW6U6,amazon,train
+amzn mktp uk mw 0 xf,Shopping,1,False,AMZN Mktp UK*MW1XF,amazon,train
+amzn mktp uk mz 0 yk,Shopping,1,False,AMZN MKTP UK*MZ4YK,amazon,train
+amzn mktp us 0 y,Shopping,1,False,AMZN Mktp US*1363Y,amazon,train
+amzn mktp us m 0 tr,Shopping,1,False,AMZN Mktp US*M74TR,amazon,train
+amzn mktp us mc 0 ck,Shopping,1,False,AMZN Mktp US*MC8CK,amazon,train
+amznmktplace,Shopping,267,False,AMZNMktplace,amazon,train
+amznmktplace amazo,Shopping,62,False,AMZNMKTPLACE AMAZO,amazon,train
+anatolia turkish r,Eating out,1,False,ANATOLIA TURKISH R,anatolia,train
+anmf credit,Income,1,False,ANMF CREDIT,anmf,train
+anoki ltd,Eating out,1,False,ANOKI LTD,anoki,train
+antony grice plum,Shopping,1,False,ANTONY GRICE (PLUM,antony,train
+apollo blinds,Shopping,2,False,APOLLO BLINDS,apollo,train
+arriva merseyside,Transport,2,False,ARRIVA MERSEYSIDE,arriva,val
+arriva trains wale,Transport,39,True,ARRIVA TRAINS WALE,arriva,val
+asha s,Eating out,1,False,ASHA'S,asha,train
+asiana hypermarket,Groceries,1,False,ASIANA HYPERMARKET,asiana,train
+aspire cafe,Eating out,1,False,ASPIRE CAFE,aspire,test
+assurant inter ltd,Bills,43,False,ASSURANT INTER LTD,assurant,test
+atrium jubilee 0,Eating out,41,False,ATRIUM JUBILEE 1,atrium,train
+audible co uk,Subscriptions,24,False,Audible.co.uk,audible,val
+audible ltd,Subscriptions,4,False,Audible Ltd,audible,val
+audible uk,Subscriptions,41,False,Audible UK,audible,val
+aviva life,Bills,21,False,AVIVA LIFE,aviva,val
+azzurri restaurant,Eating out,1,False,AZZURRI RESTAURANT,azzurri,train
+b & q 0,Shopping,1,False,B & Q 1213,b,train
+bamford c adgd,Income,1,False,BAMFORD C   ADGD,bamford,train
+banca carige cr ge,Transport,1,False,BANCA CARIGE CR GE,banca,train
+bar bigo,Eating out,1,False,BAR BIGO,bar,train
+barclays uk mtges,Bills,20,False,BARCLAYS UK MTGES,barclays,train
+bell inn,Eating out,1,False,BELL INN,bell,train
+biopoint,Shopping,1,False,BIOPOINT,biopoint,train
+birmingham int hot,Income,1,False,BIRMINGHAM INT HOT,birmingham,test
+blaze pizza,Eating out,1,False,BLAZE PIZZA,blaze,test
+blend coffee house,Eating out,3,True,BLEND COFFEE HOUSE,blend,train
+bluebird wholefood,Groceries,3,False,BLUEBIRD WHOLEFOOD,bluebird,train
+bookinguk ltd,Income,2,True,BookingUK (LTD),bookinguk,train
+bootskilburn,Shopping,1,False,BOOTSKILBURN,bootskilburn,test
+breka bakery & caf,Eating out,1,False,BREKA BAKERY & CAF,breka,train
+britannia,Shopping,1,False,BRITANNIA,britannia,train
+british gas tradin,Bills,2,False,BRITISH GAS TRADIN,british,train
+brontosaurus vegan,Eating out,44,False,Brontosaurus Vegan,brontosaurus,val
+brs wdf main,Shopping,1,False,BRS WDF MAIN,brs,train
+buddy italian rest,Eating out,1,False,BUDDY ITALIAN REST,buddy,train
+bunneys bikes limi,Shopping,1,False,BUNNEYS BIKES LIMI,bunneys,train
+burger king,Eating out,2,False,BURGER KING,burger,test
+c c swansea,Income,2,False,C C SWANSEA,c,train
+cafe chhino,Eating out,1,False,CAFE CHHINO,cafe,train
+cafe terrazzo,Eating out,11,False,CAFE TERRAZZO,cafe,train
+caffe concerto,Eating out,1,False,Caffe Concerto,caffe,train
+caffe nero 0 not,Eating out,6,False,CAFFE NERO 650 NOT,caffe,train
+caffe nero birming,Eating out,1,False,CAFFE NERO BIRMING,caffe,train
+caffe nero notting,Eating out,5,False,CAFFE NERO NOTTING,caffe,train
+calle cataluna 0,Transport,1,False,CALLE CATALUNA 4,calle,val
+candles & co,Shopping,2,False,CANDLES & CO,candles,train
+capewell window cl,Shopping,1,False,CAPEWELL WINDOW CL,capewell,train
+cardiff met ex a c,Income,1,False,CARDIFF MET EX A/C,cardiff,train
+carpetright,Shopping,1,False,CARPETRIGHT,carpetright,test
+cartwheel coffee l,Eating out,1,False,CARTWHEEL COFFEE L,cartwheel,train
+casa aereport m,Transport,1,False,CASA AEREPORT M,casa,train
+cassal restaurants,Eating out,1,False,CASSAL RESTAURANTS,cassal,train
+cc swansea c tax,Bills,46,False,CC SWANSEA C.TAX,cc,train
+cd brno hl n,Transport,1,False,CD BRNO HL.N.,cd,test
+celio 0,Shopping,1,False,CELIO 6309,celio,train
+chef express s p a,Eating out,1,False,CHEF EXPRESS S.P.A,chef,val
+china visa service,Transport,1,False,CHINA VISA SERVICE,china,train
+city flowers,Shopping,1,False,CITY FLOWERS,city,train
+city plumbing supp,Shopping,1,False,CITY PLUMBING SUPP,city,train
+classic doors and,Shopping,3,False,CLASSIC DOORS AND,classic,train
+clkbank com refund,Income,1,False,CLKBANK*COM_REFUND,clkbank,test
+club lloyds fee,Bills,50,False,CLUB LLOYDS FEE,club,train
+club lloyds waived,Income,35,False,CLUB LLOYDS WAIVED,club,train
+co op group 0,Groceries,19,False,CO-OP GROUP 010161,op,train
+co op group food,Groceries,1,False,CO-OP GROUP FOOD,op,train
+coffee 0 swansea,Eating out,6,False,COFFEE#1 SWANSEA,coffee,train
+coffee no 0 swanse,Eating out,1,False,COFFEE NO 1 SWANSE,coffee,train
+confetti constella,Shopping,5,False,CONFETTI CONSTELLA,confetti,val
+cool fish rides s,Income,1,False,COOL FISH RIDES S,cool,train
+corgi homeplan,Bills,17,False,CORGI HOMEPLAN,corgi,train
+corgi homeplan ca,Bills,16,False,CORGI HOMEPLAN CA,corgi,train
+cosmic kitchen lim,Shopping,1,False,COSMIC KITCHEN LIM,cosmic,train
+costa coffee 0,Eating out,1,False,COSTA COFFEE 43038,costa,train
+coviran los abrigo,Groceries,1,False,COVIRAN LOS ABRIGO,coviran,train
+crystal clear,Shopping,1,False,CRYSTAL CLEAR,crystal,train
+crystal dragon,Shopping,1,False,CRYSTAL DRAGON,crystal,train
+cyclechic ltd,Shopping,1,False,CYCLECHIC LTD,cyclechic,train
+dance in time bout,Shopping,3,False,DANCE IN TIME BOUT,dance,train
+darcys restaurant,Eating out,1,False,DARCYS RESTAURANT,darcys,train
+db automaten,Transport,1,False,DB AUTOMATEN,db,val
+debenhams,Shopping,1,False,DEBENHAMS,debenhams,train
+deedees aps,Eating out,1,False,DEEDEES ApS,deedees,train
+deliveroo,Eating out,1,False,DELIVEROO,deliveroo,train
+deliveroo co uk,Eating out,3,False,DELIVEROO.CO.UK,deliveroo,train
+deliveroocouk,Eating out,10,False,DELIVEROOCOUK,deliveroocouk,test
+delta air baggag,Transport,2,False,DELTA AIR   Baggag,delta,train
+deposit protection,Income,1,False,DEPOSIT PROTECTION,deposit,train
+derby med cafe,Eating out,5,False,DERBY MED CAFE,derby,test
+dezrez legal ltd,Bills,2,False,DEZREZ LEGAL LTD,dezrez,val
+disney store notti,Shopping,1,False,DISNEY STORE NOTTI,disney,test
+domino s pizza,Eating out,5,False,DOMINO'S PIZZA,domino,val
+domino s pizza h,Income,1,False,DOMINO'S PIZZA - H,domino,val
+dosa n chutney,Eating out,5,False,DOSA N CHUTNEY,dosa,train
+doughnotts bakery,Eating out,6,False,DOUGHNOTTS BAKERY,doughnotts,train
+dwr cymru w water,Bills,55,False,DWR CYMRU W WATER,dwr,train
+dwr cymru welsh wa,Income,1,False,DWR CYMRU WELSH WA,dwr,train
+e jakubowska,Income,1,False,E JAKUBOWSKA,e,train
+east mids railway,Transport,7,False,EAST MIDS RAILWAY,east,test
+eastern avenue re,Shopping,1,False,*EASTERN AVENUE RE,eastern,test
+eastmidlandscom,Transport,1,False,EASTMIDLANDSCOM,eastmidlandscom,train
+easyjet 0 epk,Transport,1,False,EASYJET   000EPK,easyjet,train
+easyjet 0 eqp,Transport,1,False,EASYJET   000EQP,easyjet,train
+easyjet 0 ewx,Transport,1,False,EASYJET   000EWX,easyjet,train
+easyjet 0 exg,Transport,1,False,EASYJET   000EXG,easyjet,train
+easyjet 0 k 0,Transport,1,False,EASYJET   000K38,easyjet,train
+easyjet eqwfkg,Transport,1,False,EASYJET   EQWFKG,easyjet,train
+easyjet erb 0,Transport,1,False,EASYJET   ERB813,easyjet,train
+easyjet esvs 0 j,Transport,1,False,EASYJET   ESVS7J,easyjet,train
+easyjet evxnx 0,Transport,2,False,EASYJET   EVXNX8,easyjet,train
+eb 0 ieee confe,Transport,1,False,EB 2021 IEEE CONFE,ieee,train
+ec giftware ltd,Income,2,True,EC GIFTWARE LTD,ec,test
+ecotricity,Bills,4,False,ECOTRICITY,ecotricity,val
+electrolux plc,Shopping,1,False,Electrolux plc,electrolux,test
+embassy suites bal,Transport,1,False,EMBASSY SUITES BAL,embassy,train
+escobar,Eating out,1,False,ESCOBAR,escobar,train
+estrel front offic,Transport,1,False,ESTREL FRONT OFFIC,estrel,test
+etsy com auragra,Shopping,1,False,ETSY.COM - AURAGRA,etsy,train
+exotica,Groceries,3,False,EXOTICA,exotica,val
+expedia 0,Transport,8,False,EXPEDIA 7425718119,expedia,train
+f flow aarhus univ,Income,1,False,F/FLOW AARHUS UNIV,f,val
+f flow grindeys ll,Income,1,False,F/FLOW GRINDEYS LL,f,val
+f flow howells leg,Income,1,False,F/FLOW HOWELLS LEG,f,val
+f flow kathleen m,Income,1,False,F/FLOW KATHLEEN M,f,val
+f flow king abdull,Income,1,False,F/FLOW KING ABDULL,f,val
+f flow natwest ban,Income,1,False,F/FLOW NATWEST BAN,f,val
+f flow university,Income,1,False,F/FLOW UNIVERSITY,f,val
+falafel,Eating out,2,False,FALAFEL,falafel,val
+farm fresh notting,Eating out,1,False,FARM FRESH NOTTING,farm,val
+feelings gift shop,Shopping,1,False,FEELINGS GIFT SHOP,feelings,test
+fgw websales,Transport,1,False,FGW WEBSALES,fgw,train
+freshii 0,Eating out,1,False,FRESHII - 653,freshii,train
+funky futon co ltd,Shopping,1,False,FUNKY FUTON CO LTD,funky,train
+gap us 0,Shopping,1,False,GAP US 822,gap,train
+getyourguide uk lt,Transport,3,True,GetYourGuide UK Lt,getyourguide,val
+ghousia foods,Groceries,16,False,GHOUSIA FOODS,ghousia,train
+good energy gas,Bills,18,False,GOOD ENERGY GAS,good,train
+good energy ltd,Bills,53,True,GOOD ENERGY LTD,good,train
+google ireland,Income,8,False,GOOGLE IRELAND,google,test
+google youtube vi,Subscriptions,5,False,GOOGLE *YouTube Vi,google,test
+grape tree,Groceries,1,False,GRAPE TREE,grape,train
+greggs,Eating out,2,False,GREGGS,greggs,train
+greggs plc,Eating out,10,False,GREGGS PLC,greggs,train
+gwr bristol tm sst,Transport,1,False,GWR BRISTOL TM SST,gwr,train
+gwr lon padd to,Transport,1,False,GWR LON PADD TO,gwr,train
+gwr stoke giff sst,Transport,1,False,GWR STOKE GIFF SST,gwr,train
+gwr websales,Transport,8,False,GWR WEBSALES,gwr,train
+gwr websales ecom,Transport,1,False,GWR WEBSALES ECOM,gwr,train
+h & m,Shopping,1,False,H & M,h,train
+h & m 0,Shopping,2,False,H & M  5,h,train
+harlands,Health,5,False,HARLANDS,harlands,train
+harlands group,Health,1,False,HARLANDS GROUP,harlands,train
+hartleys sandwich,Eating out,1,False,HARTLEYS SANDWICH,hartleys,train
+heavenly desserts,Eating out,13,False,HEAVENLY DESSERTS,heavenly,test
+hilton htl univ of,Transport,1,False,HILTON HTL UNIV OF,hilton,train
+hmshost amsterdam,Eating out,4,False,HMSHOST AMSTERDAM,hmshost,test
+holland & barrett,Groceries,14,False,HOLLAND & BARRETT,holland,train
+houston george bus,Transport,1,False,HOUSTON GEORGE BUS,houston,train
+howells legal limi,Income,1,False,HOWELLS LEGAL LIMI,howells,test
+howells solicitors,Bills,1,False,HOWELLS SOLICITORS,howells,test
+hp inc uk limited,Shopping,2,False,HP INC UK LIMITED,hp,val
+hpi instant ink uk,Subscriptions,18,False,HPI INSTANT INK UK,hpi,train
+hui lau shan,Eating out,1,False,HUI LAU SHAN,hui,train
+iisl client gbp se,Income,16,False,IISL CLIENT GBP SE,iisl,train
+ikea ltd shop onli,Shopping,7,True,IKEA LTD SHOP ONLI,ikea,train
+ikea online,Shopping,6,False,IKEA ONLINE,ikea,train
+informa uk ltd,Income,1,False,INFORMA UK LTD,informa,train
+interest gross,Income,52,False,INTEREST (GROSS),interest,train
+interest net,Income,9,False,INTEREST (NET),interest,train
+irg advisors llp,Income,2,False,IRG ADVISORS LLP,irg,train
+istanbul restauran,Eating out,1,False,ISTANBUL RESTAURAN,istanbul,val
+italian village,Eating out,1,False,ITALIAN VILLAGE,italian,train
+itunes com bill,Subscriptions,1,False,ITUNES.COM/BILL,itunes,train
+iz bellapaella,Eating out,1,False,IZ *BELLAPAELLA,bellapaella,train
+iz bird & blend t,Eating out,1,False,IZ *BIRD & BLEND T,bird,val
+iz brontosaurus v,Eating out,2,False,IZ *Brontosaurus V,brontosaurus,val
+iz epicuriosity l,Groceries,1,False,IZ *EPICURIOSITY L,epicuriosity,train
+iz ezy vegan ltd,Eating out,1,False,IZ *EZY VEGAN LTD,ezy,test
+iz friska ltd,Eating out,1,False,IZ *Friska Ltd,friska,train
+iz ltd group limi,Shopping,1,False,IZ *LTD GROUP LIMI,ltd,train
+iz nottingham bik,Shopping,1,False,IZ *Nottingham Bik,nottingham,train
+iz secret burger,Eating out,1,False,IZ *Secret Burger,secret,train
+iz white rose tra,Shopping,4,False,IZ *WHITE ROSE TRA,white,test
+iz yogaya cic,Health,1,False,IZ *Yogaya CIC,yogaya,train
+j b pearce ltd,Transport,1,False,J B PEARCE LTD,j,val
+j d sports plc,Shopping,1,False,J D SPORTS PLC,j,val
+japan restaurant,Eating out,1,False,JAPAN RESTAURANT,japan,test
+js online grocery,Groceries,20,True,JS ONLINE GROCERY,js,train
+jumbo setubal,Shopping,1,False,JUMBO SETUBAL,jumbo,val
+jumon,Eating out,1,False,JUMON,jumon,train
+kaya food centre,Groceries,1,False,Kaya Food Centre,kaya,val
+kellys cellars,Eating out,1,False,KELLYS CELLARS,kellys,train
+kfc nottingham,Eating out,2,False,KFC NOTTINGHAM,kfc,test
+kiehls since 0,Shopping,1,False,Kiehls since 1851,kiehls,train
+klm fssc bud schi,Transport,1,False,KLM FSSC BUD SCHI,klm,test
+klm netherla 0,Transport,1,False,KLM NETHERLA074821,klm,test
+klm ref ugua 0 r opt,Transport,1,False,KLM*REF UGUA8R OPT,klm,test
+klm uk 0,Transport,6,False,KLM UK  074341,klm,test
+klm unitedki 0,Transport,2,False,KLM UNITEDKI074823,klm,test
+las iguanas,Eating out,1,False,LAS IGUANAS,las,train
+las iguanas temp,Eating out,1,False,LAS IGUANAS - TEMP,las,train
+las igunas,Eating out,1,False,LAS IGUNAS,las,train
+lidl gb nottingha,Groceries,133,False,LIDL GB  NOTTINGHA,lidl,train
+lidl gb nottingham,Groceries,74,False,LIDL GB NOTTINGHAM,lidl,train
+lidl ni ltd,Groceries,2,False,LIDL NI LTD,lidl,train
+lifeloaded ltd,Income,1,False,LIFELOADED LTD,lifeloaded,test
+little wing pizzer,Eating out,1,False,LITTLE WING PIZZER,little,val
+loyd 0 oxford st,Income,7,False,LOYD 802 OXFORD ST,loyd,train
+loyd wales univ sw,Shopping,1,False,LOYD WALES UNIV SW,loyd,train
+lul ticket machine,Transport,5,False,LUL TICKET MACHINE,lul,train
+lush retail ltd,Shopping,1,False,LUSH RETAIL LTD,lush,test
+lush uk,Shopping,3,False,Lush UK,lush,test
+lv life,Bills,44,False,LV LIFE,lv,train
+lvfs ltd a a c,Bills,1,False,LVFS LTD A A/C,lvfs,val
+m&s simply food,Groceries,1,False,M&S SIMPLY FOOD -,m&s,val
+m&s simply food ss,Groceries,4,False,M&S SIMPLY FOOD SS,m&s,val
+mariana mills,Income,13,False,MARIANA MILLS,mariana,train
+mariana mills 0 nov 0,Income,1,False,MARIANA MILLS 13NOV16,mariana,train
+mark neal winstein,Income,1,False,MARK NEAL WINSTEIN,mark,test
+marks&spencer plc,Shopping,34,False,MARKS&SPENCER PLC,marks&spencer,test
+masala junction,Eating out,1,False,MASALA JUNCTION,masala,train
+mcdonalds,Eating out,2,False,MCDONALDS,mcdonalds,train
+medina continental,Eating out,1,False,MEDINA CONTINENTAL,medina,val
+meia duzia,Shopping,1,False,MEIA DUZIA,meia,val
+miah ma,Income,1,False,MIAH MA,miah,test
+mib aarhus lufthav,Eating out,2,False,MIB AARHUS LUFTHAV,mib,val
+middlesex univ,Income,4,False,MIDDLESEX UNIV,middlesex,train
+midttrafik,Transport,2,False,MIDTTRAFIK,midttrafik,val
+minipreco loios 0,Groceries,1,False,MINIPRECO LOIOS 2,minipreco,train
+mogal express,Groceries,2,False,MOGAL EXPRESS,mogal,train
+mountain warehouse,Shopping,2,False,MOUNTAIN WAREHOUSE,mountain,train
+mowgli street food,Eating out,2,False,MOWGLI STREET FOOD,mowgli,test
+muang thai 0 ltd,Eating out,1,False,MUANG THAI 9 LTD,muang,train
+murat food centre,Groceries,1,False,Murat food centre,murat,train
+nandos bullring,Eating out,1,False,NANDOS BULLRING,nandos,val
+national merch,Shopping,1,False,NATIONAL MERCH,national,val
+national westminst,Bills,1,False,NATIONAL WESTMINST,national,val
+natwest bank,Bills,24,False,NATWEST BANK,natwest,train
+nbx at 0 space,Health,2,False,NBX*AT1.SPACE,at,test
+ncc trade cred new,Income,2,False,NCC TRADE CRED NEW,ncc,train
+new street hco,Shopping,1,False,NEW STREET HCO,new,val
+newslink 0 bos,Shopping,1,False,NEWSLINK 16 BOS,newslink,train
+no twelve,Eating out,2,False,No. Twelve,no,val
+nottm city counc,Bills,24,False,NOTTM CITY COUNC,nottm,train
+ns delft,Transport,1,False,NS DELFT,ns,train
+ns schiphol,Transport,2,False,NS SCHIPHOL,ns,train
+o 0,Bills,84,False,O2,o,train
+o connor carol,Income,1,False,O CONNOR CAROL,o,train
+octopus energy,Bills,15,False,OCTOPUS ENERGY,octopus,test
+old navy 0,Shopping,1,False,OLD NAVY 4218,old,val
+onebelow,Shopping,4,False,ONEBELOW,onebelow,train
+open university,Income,1,False,OPEN UNIVERSITY,open,train
+oriental mart,Groceries,1,False,ORIENTAL MART,oriental,test
+oriental mart hydr,Groceries,72,False,ORIENTAL MART HYDR,oriental,test
+ozan international,Groceries,1,False,OZAN INTERNATIONAL,ozan,train
+p prokurat,Income,1,False,P PROKURAT,p,train
+pasties 0 you ltd,Eating out,1,False,PASTIES 4 YOU LTD,pasties,train
+patricia a s law,Shopping,2,False,PATRICIA A S LAW,patricia,val
+paulina pippen,Income,9,False,PAULINA PIPPEN,paulina,train
+paypal code 0,Income,1,False,PAYPAL CODE 3241,code,train
+paypal vimeo inc,Subscriptions,1,False,PAYPAL *VIMEO INC,vimeo,train
+persimmon homes we,Shopping,1,False,PERSIMMON HOMES WE,persimmon,val
+peter alan residen,Bills,1,False,PETER ALAN RESIDEN,peter,train
+pie minister,Eating out,3,True,PIE MINISTER,pie,train
+pizza express,Eating out,3,False,PIZZA EXPRESS,pizza,test
+pizza forum,Eating out,1,False,Pizza Forum,pizza,test
+pizzamisu,Eating out,1,False,PIZZAMISU,pizzamisu,train
+plusnet plc 0 0,Bills,3,True,PLUSNET PLC 0845 1,plusnet,train
+plusnet plc pay ac,Income,1,False,PLUSNET PLC PAY AC,plusnet,train
+poundland ltd 0,Groceries,9,False,POUNDLAND LTD 1718,poundland,train
+poundstretcher 0,Groceries,3,False,POUNDSTRETCHER 63,poundstretcher,train
+pp doughnotts,Eating out,10,False,PP*DOUGHNOTTS,pp,train
+pret a manger,Eating out,2,False,PRET A MANGER,pret,train
+prickly pear,Eating out,2,False,PRICKLY PEAR,prickly,train
+primark,Shopping,2,False,PRIMARK,primark,train
+principality bs,Bills,24,False,PRINCIPALITY BS,principality,train
+prospect point bar,Eating out,1,False,PROSPECT POINT BAR,prospect,train
+pub on the pond,Eating out,1,False,PUB ON THE POND,pub,train
+pure gym ltd,Health,3,False,PURE GYM LTD,pure,val
+puregym limited,Health,1,False,PureGym Limited,puregym,val
+q wang,Income,14,False,Q WANG,q,val
+q wang 0 mar 0,Income,1,False,Q WANG   14MAR20,q,val
+r lawrence,Income,23,False,R LAWRENCE,r,train
+r lawrence 0 apr 0,Income,2,False,R LAWRENCE  02APR22,r,train
+r lawrence 0 aug 0,Income,1,False,R LAWRENCE  24AUG19,r,train
+r lawrence 0 feb 0,Income,1,False,R LAWRENCE  29FEB20,r,train
+r lawrence 0 mar 0,Income,1,False,R LAWRENCE  01MAR20,r,train
+r lawrence 0 may 0,Income,2,False,R LAWRENCE  29MAY21,r,train
+rac electrical con,Shopping,1,False,RAC ELECTRICAL CON,rac,train
+rajah food store l,Groceries,5,False,RAJAH FOOD STORE L,rajah,train
+remus,Shopping,1,False,REMUS,remus,train
+remus managementv 0,Shopping,1,False,REMUS MANAGEMENTV2,remus,train
+rest jardim das ce,Eating out,1,False,REST JARDIM DAS CE,rest,test
+restaurante da ter,Eating out,1,False,RESTAURANTE DA TER,restaurante,test
+revolut 0,Eating out,1,False,REVOLUT*7996*,revolut,val
+revolution de cuba,Eating out,11,False,REVOLUTION DE CUBA,revolution,train
+roma termini self,Transport,1,False,ROMA TERMINI SELF,roma,train
+ronsons 0,Shopping,1,False,RONSONS #102,ronsons,val
+rotheras cli,Income,1,False,ROTHERAS /CLI,rotheras,train
+ryanair 0,Transport,6,False,RYANAIR   224000,ryanair,train
+s h s,Income,1,False,S.H.S.,s,test
+sainsbury s s mkt,Groceries,10,False,SAINSBURY'S S/MKT,sainsbury,train
+sainsbury s s mkts,Groceries,1,False,SAINSBURY S S/MKTS,sainsbury,train
+sainsburys s mkt,Groceries,3,False,SAINSBURYS S/MKT,sainsburys,test
+sainsburys s mkts,Groceries,22,False,SAINSBURYS S/MKTS,sainsburys,test
+sainsburys swans,Groceries,2,False,SAINSBURYS - SWANS,sainsburys,test
+santander mortgage,Bills,7,False,SANTANDER MORTGAGE,santander,train
+savers 0,Shopping,1,False,SAVERS - 1207,savers,val
+sby swansea upl c,Shopping,2,False,SBY  SWANSEA UPL C,sby,train
+scandic aarhus cit,Transport,1,False,SCANDIC AARHUS CIT,scandic,val
+severn trent water,Bills,24,True,SEVERN TRENT WATER,severn,train
+shakshuka,Eating out,1,False,SHAKSHUKA,shakshuka,train
+sharedealing hsdl,Income,2,False,SHAREDEALING HSDL,sharedealing,train
+sharif and sons su,Groceries,8,False,SHARIF AND SONS SU,sharif,val
+sheila smith,Income,16,False,SHEILA SMITH,sheila,val
+shop 0 fashion sh,Shopping,1,False,Shop 1/ Fashion Sh,shop,train
+shopping domus tri,Shopping,1,False,Shopping Domus Tri,shopping,test
+shrewsbury starbuc,Eating out,1,False,SHREWSBURY STARBUC,shrewsbury,train
+shs,Shopping,2,False,SHS,shs,train
+silver account,Bills,1,False,SILVER ACCOUNT,silver,test
+skechers plymouth,Shopping,1,False,SKECHERS PLYMOUTH,skechers,train
+skechers usa 0,Shopping,1,False,SKECHERS-USA #229,skechers,train
+sketty swansea,Income,1,False,SKETTY SWANSEA,sketty,train
+skr ethical pets,Shopping,1,False,SKR*ETHICAL PETS,skr,test
+skype com go bill,Subscriptions,1,False,SKYPE.COM/GO/BILL,skype,test
+skype subscription,Subscriptions,2,False,SKYPE SUBSCRIPTION,skype,test
+slim chickens nott,Groceries,1,False,SLIM CHICKENS NOTT,slim,train
+solo grano,Eating out,12,False,SOLO GRANO,solo,train
+southbank bar,Eating out,1,False,SOUTHBANK BAR,southbank,test
+sp homedetail uk,Shopping,1,False,SP * HOMEDETAIL-UK,homedetail,val
+sportsdirect 0,Shopping,3,False,SPORTSDIRECT 195,sportsdirect,train
+springfield develo,Shopping,1,False,SPRINGFIELD DEVELO,springfield,train
+sq divine coffee,Eating out,1,False,SQ *DIVINE COFFEE,divine,train
+sq floor & decor,Shopping,1,False,SQ *FLOOR & DECOR,floor,train
+sq tiki bar,Eating out,1,False,SQ *TIKI BAR,tiki,val
+st paul s bay,Transport,1,False,ST PAUL'S BAY,st,train
+stalida malia,Transport,1,False,Stalida-Malia,stalida,val
+starbucks,Eating out,23,False,STARBUCKS,starbucks,train
+starbucks cafe,Eating out,1,False,STARBUCKS CAFE,starbucks,train
+starbucks coffee c,Eating out,1,False,STARBUCKS COFFEE C,starbucks,train
+stfc ap,Income,1,False,STFC AP,stfc,train
+subway 0 belfa,Eating out,1,False,Subway 69392 Belfa,subway,train
+subway 0 corne,Eating out,3,False,Subway 26377 Corne,subway,train
+subway 0 lento,Eating out,1,False,Subway 30392 Lento,subway,train
+subway 0 midla,Eating out,47,False,Subway 32610 Midla,subway,train
+subway 0 victo,Eating out,2,False,Subway 39497 Victo,subway,train
+sumup taxi first,Transport,1,False,SumUp  *Taxi first,taxi,train
+superdrug stores p,Shopping,1,False,SUPERDRUG STORES P,superdrug,train
+supreme airport sh,Transport,1,False,SUPREME AIRPORT SH,supreme,train
+susu trading ltd,Shopping,5,False,SUSU TRADING LTD,susu,train
+sutton coldfield a,Transport,2,False,SUTTON COLDFIELD A,sutton,train
+swansea food centr,Eating out,1,False,SWANSEA FOOD CENTR,swansea,train
+swansea uni cate,Eating out,6,False,SWANSEA UNI - CATE,swansea,train
+swansea uni pay,Income,46,False,SWANSEA UNI - PAY,swansea,train
+swansea university,Income,48,False,SWANSEA UNIVERSITY,swansea,train
+t 0 tea saloon,Eating out,2,False,T4 TEA SALOON,t,train
+t k maxx,Shopping,15,False,T K MAXX,t,train
+talktalk limited,Bills,28,False,TALKTALK LIMITED,talktalk,train
+tasnack,Eating out,1,False,Tasnack,tasnack,train
+terra restaurante,Eating out,1,False,TERRA RESTAURANTE,terra,train
+tesco store 0,Groceries,14,False,TESCO STORE 3033,tesco,train
+tesco stores 0,Groceries,34,False,TESCO STORES 6430,tesco,train
+tfw rail services,Transport,19,False,TFW RAIL SERVICES,tfw,train
+the bayview pub an,Eating out,1,False,THE BAYVIEW PUB AN,bayview,train
+the bike hub,Shopping,8,False,THE BIKE HUB,bike,train
+the bike shop,Shopping,1,False,THE BIKE SHOP,bike,train
+the blind rabbit,Eating out,2,False,THE BLIND RABBIT,blind,train
+the body shop,Shopping,2,False,The Body Shop,body,train
+the body shop intl,Shopping,1,False,THE BODY SHOP INTL,body,train
+the calcutta club,Eating out,2,True,THE CALCUTTA CLUB,calcutta,train
+the corinthian,Eating out,2,False,The Corinthian,corinthian,train
+the giants barn ca,Eating out,1,False,THE GIANTS BARN CA,giants,train
+the gym limited,Health,1,False,THE GYM LIMITED,gym,train
+the gym ltd,Health,12,False,THE GYM LTD,gym,train
+the health shop,Shopping,1,False,THE HEALTH SHOP,health,train
+the langley arms,Transport,1,False,THE LANGLEY ARMS,langley,train
+the little carpet,Shopping,1,False,THE LITTLE CARPET,little,val
+the ned ludd,Eating out,1,False,THE NED LUDD,ned,train
+the new continenta,Eating out,1,False,THE NEW CONTINENTA,new,val
+the organ grinder,Eating out,1,False,THE ORGAN GRINDER,organ,train
+the principal manc,Eating out,1,False,THE PRINCIPAL MANC,principal,train
+the renewable ener,Bills,7,False,THE RENEWABLE ENER,renewable,test
+the rise bakery,Eating out,2,False,THE RISE BAKERY,rise,train
+the speciality cof,Eating out,1,False,The Speciality Cof,speciality,val
+the terrace cafe m,Eating out,1,False,THE TERRACE CAFE M,terrace,train
+tickets 0,Transport,3,False,TICKETS08712200260,tickets,train
+timpson ltd,Shopping,2,False,TIMPSON LTD,timpson,test
+trading 0 uk,Income,1,False,Trading212UK,trading,train
+trainaway aps,Transport,6,False,TRAINAWAY APS,trainaway,val
+tristrams,Bills,2,False,TRISTRAMS,tristrams,train
+tristrams lettings,Bills,11,False,TRISTRAMS LETTINGS,tristrams,train
+tui,Transport,2,False,TUI,tui,train
+turkish ltd 0,Transport,3,False,TURKISH LTD 311058,turkish,train
+tv licence mbp,Bills,24,False,TV LICENCE MBP,tv,val
+u canteen,Eating out,1,False,U CANTEEN,u,test
+uber eats,Eating out,1,False,UBER   *EATS,uber,train
+uber trip,Transport,53,False,UBER   *TRIP,uber,train
+uber trip help ub,Transport,2,False,UBER *TRIP HELP.UB,uber,train
+uber trip help ube,Transport,3,False,UBER TRIP HELP.UBE,uber,train
+unii of bham inst,Income,1,False,UNII OF BHAM INST,unii,train
+uniof warwick,Income,1,False,UNIOF WARWICK,uniof,train
+union rooms,Eating out,3,False,UNION ROOMS,union,train
+united 0,Transport,2,False,UNITED  016260,united,test
+united air 0,Transport,1,False,UNITED AIR  016936,united,test
+univ of nottingham,Income,33,False,UNIV OF NOTTINGHAM,univ,train
+university of east,Income,1,False,UNIVERSITY OF EAST,university,train
+university of hou,Transport,1,False,*UNIVERSITY OF HOU,university,train
+university of oxfo,Income,1,False,UNIVERSITY OF OXFO,university,train
+uplands chiropract,Health,1,False,UPLANDS CHIROPRACT,uplands,train
+v spot,Eating out,2,False,V Spot,v,train
+valley mill ltd,Shopping,1,False,VALLEY MILL LTD,valley,train
+vancouver cbc & m,Transport,1,False,*VANCOUVER CBC & M,vancouver,val
+vegan launch,Eating out,1,False,VEGAN LAUNCH,vegan,train
+vietnamese street,Eating out,1,False,VIETNAMESE STREET,vietnamese,train
+virgin media pymts,Bills,70,False,VIRGIN MEDIA PYMTS,virgin,train
+visit belfast,Transport,1,False,VISIT BELFAST,visit,train
+wagamama birmingha,Eating out,2,False,WAGAMAMA BIRMINGHA,wagamama,train
+wagamama cardiff l,Eating out,1,False,WAGAMAMA CARDIFF L,wagamama,train
+wasabi birmingham,Eating out,5,False,WASABI BIRMINGHAM,wasabi,train
+watson & pratts,Groceries,4,False,WATSON & PRATTS,watson,train
+west coast trains,Transport,1,False,WEST COAST TRAINS,west,train
+wh smith,Shopping,2,False,WH SMITH,wh,train
+wheelhouse,Eating out,1,False,WHEELHOUSE,wheelhouse,test
+white rose trading,Shopping,1,False,WHITE ROSE TRADING,white,test
+wholefds blh 0,Groceries,1,False,WHOLEFDS BLH 10091,wholefds,val
+wilko retail limit,Shopping,21,False,WILKO RETAIL LIMIT,wilko,train
+wilsonova 0 0,Transport,1,False,WILSONOVA 300/8,wilsonova,train
+wm morrisons store,Groceries,2,False,WM MORRISONS STORE,wm,train
+worth the weight l,Shopping,1,False,WORTH THE WEIGHT L,worth,train
+wu,Income,1,False,WU,wu,train
+www allbambooltd c,Shopping,1,False,WWW.ALLBAMBOOLTD.C,allbambooltd,train
+www colstonhall or,Transport,1,False,WWW.COLSTONHALL.OR,colstonhall,test
+www dezrezlegal co,Bills,3,False,WWW.DEZREZLEGAL.CO,dezrezlegal,train
+www doughn doughn,Eating out,4,False,WWW.DOUGHN* DOUGHN,doughn,test
+www doughnottsoffi,Eating out,9,False,WWW.DOUGHNOTTSOFFI,doughnottsoffi,train
+www goodenergy co,Bills,1,False,WWW.GOODENERGY.CO.,goodenergy,train
+www organicfreshfo,Groceries,2,False,WWW.ORGANICFRESHFO,organicfreshfo,val
+www so energy,Bills,1,False,WWW.SO.ENERGY,so,train
+yankee store,Shopping,3,False,YANKEE STORE,yankee,val
+ye olde trip to je,Eating out,1,False,YE OLDE TRIP TO JE,ye,train
+yewande marian ade,Income,4,False,YEWANDE MARIAN ADE,yewande,train
+yolk,Eating out,1,False,YOLK.,yolk,val
+zara nottingham,Shopping,1,False,ZARA NOTTINGHAM,zara,train
+zara swansea,Shopping,2,False,ZARA SWANSEA,zara,train
+zinco lounge,Eating out,8,False,ZINCO LOUNGE,zinco,test
+zoe zappa,Income,1,False,Zoe Zappa,zoe,train
+ztl white rose tra,Shopping,1,False,ZTL*White Rose Tra,ztl,train
+zurich,Bills,28,False,ZURICH,zurich,train
