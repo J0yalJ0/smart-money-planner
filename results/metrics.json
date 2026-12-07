@@ -16,7 +16,12 @@
     "real_ryanward_au": {
       "accuracy": 0.3053,
       "macro_f1": 0.2422
-    }
+    },
+    "real_moneydata_uk": {
+      "accuracy": 0.5072,
+      "macro_f1": 0.4607
+    },
+    "live": false
   },
   "1D-CNN": {
     "train_seconds": 213.3,
@@ -58,7 +63,12 @@
     "real_ryanward_au": {
       "accuracy": 0.2743,
       "macro_f1": 0.2336
-    }
+    },
+    "real_moneydata_uk": {
+      "accuracy": 0.4638,
+      "macro_f1": 0.3753
+    },
+    "live": false
   },
   "Ensemble (BiLSTM + TF-IDF)": {
     "seen_merchants": {
@@ -76,7 +86,12 @@
     "real_ryanward_au": {
       "accuracy": 0.292,
       "macro_f1": 0.2345
-    }
+    },
+    "real_moneydata_uk": {
+      "accuracy": 0.4638,
+      "macro_f1": 0.3885
+    },
+    "live": false
   },
   "BiLSTM + attention (no pretrained)": {
     "train_seconds": 144.9,
@@ -98,5 +113,41 @@
       "accuracy": 0.2212,
       "macro_f1": 0.2981
     }
+  },
+  "Ensemble (MoneyData)": {
+    "trained_on": "MoneyData train (distinct lines)",
+    "real_moneydata_uk": {
+      "accuracy": 0.4493,
+      "macro_f1": 0.2832
+    },
+    "real_surge_us": {
+      "accuracy": 0.3059,
+      "macro_f1": 0.2166
+    },
+    "real_ryanward_au": {
+      "accuracy": 0.4823,
+      "macro_f1": 0.2329
+    }
+  },
+  "Ensemble (synthetic + MoneyData)": {
+    "trained_on": "mean of the synthetic ensemble and the MoneyData ensemble (experiment D)",
+    "live": true,
+    "real_moneydata_uk": {
+      "accuracy": 0.5797,
+      "macro_f1": 0.4739
+    },
+    "real_surge_us": {
+      "accuracy": 0.4249,
+      "macro_f1": 0.4087
+    },
+    "real_ryanward_au": {
+      "accuracy": 0.4469,
+      "macro_f1": 0.3713
+    }
+  },
+  "_convention": {
+    "macro_f1": "macro F1 = unweighted mean of per-category F1 over the categories present in that test set's true labels (sklearn f1_score, average='macro', labels=categories in y_true, zero_division=0); categories that are only predicted are not averaged in. Ryan Ward AU has no Shopping or Health rows, so it averages 6.",
+    "real_moneydata_uk": "MoneyData test split: 69 distinct lines from merchants not seen in training",
+    "details": "results/moneydata_experiments/metrics.json"
   }
 }

@@ -1,11 +1,15 @@
 """Loads the trained models and categorises one transaction line.
 
-Category  = average of BiLSTM+attention and TF-IDF baseline probabilities
-            (the ensemble scored best in results/metrics.json).
-Key words = the BiLSTM attention weights over the cleaned words.
+Category  = experiment D in results/moneydata_experiments: the average of two
+            ensembles, each the mean of a BiLSTM+attention and a TF-IDF baseline:
+              - trained on synthetic UK transactions   (models/)
+              - trained on real MoneyData transactions (models/moneydata/)
+            D scored best of the tested models on the MoneyData test split and
+            Surge AI US (see results/metrics.json).
+Key words = the two BiLSTMs' attention weights over the cleaned words, averaged.
 
-The BiLSTM runs in NumPy (backend/numpy_bilstm.py) from weights exported by
-src/export_numpy.py, so the API doesn't need TensorFlow. Output matches Keras.
+The BiLSTMs run in NumPy (backend/numpy_bilstm.py) from exported weights, so the
+API doesn't need TensorFlow. Output matches Keras.
 """
 import sys
 from pathlib import Path
@@ -20,17 +24,27 @@ from config import CATEGORIES, MAX_WORDS, MODELS_DIR  # noqa: E402
 from numpy_bilstm import NumpyBiLSTM  # noqa: E402
 from text import clean  # noqa: E402
 
+MODEL_SETS = (MODELS_DIR, MODELS_DIR / "moneydata")   # synthetic, MoneyData
+
 
 class Predictor:
     def __init__(self):
-        self.bilstm = NumpyBiLSTM(MODELS_DIR / "bilstm_attention.npz")
-        self.baseline = joblib.load(MODELS_DIR / "baseline.joblib")
+        self.sets = [(NumpyBiLSTM(d / "bilstm_attention.npz"), joblib.load(d / "baseline.joblib"))
+                     for d in MODEL_SETS]
+
+    def probabilities(self, text: str):
+        """Class probabilities (CATEGORIES order) and attention per word slot,
+        for an already-cleaned line."""
+        probs, alphas = [], []
+        for bilstm, baseline in self.sets:
+            p_nn, alpha = bilstm.predict(text)
+            probs.append((p_nn + baseline.predict_proba([text])[0]) / 2)
+            alphas.append(alpha)
+        return np.mean(probs, axis=0), np.mean(alphas, axis=0)
 
     def predict(self, description: str) -> dict:
         text = clean(description)
-        probs_nn, alpha = self.bilstm.predict(text)
-        probs_base = self.baseline.predict_proba([text])
-        probs = (probs_nn + probs_base[0]) / 2
+        probs, alpha = self.probabilities(text)
         order = np.argsort(-probs)
         words = text.split()[:MAX_WORDS]
         weights = alpha[: len(words)]
