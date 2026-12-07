@@ -106,6 +106,16 @@ export default function App() {
         </div>
       </main>
 
+      <footer className="footer">
+        <div className="footinner">
+          <span>Developed by <strong>Joyal Jomon</strong></span>
+          <span className="dot" aria-hidden="true">·</span>
+          <span>Ulster University</span>
+          <span className="dot" aria-hidden="true">·</span>
+          <span>COM737 Deep Learning and NLP</span>
+        </div>
+      </footer>
+
       {editing && (
         <BudgetSettings budgets={s.budget_settings} onClose={() => setEditing(false)}
           onSave={async (b) => { await update(api.setBudgets)(b); setEditing(false) }} />
