@@ -91,11 +91,6 @@ export default function Hero() {
           you’re on track, where your month is heading, and how much is safe to spend today.
         </p>
       </section>
-
-      <p className="bgphoto__credit">
-        Photo: Ikrash Muhammad on{' '}
-        <a href="https://unsplash.com/s/photos/money-dark-background" target="_blank" rel="noopener">Unsplash</a>
-      </p>
     </>
   )
 }
