@@ -5,3 +5,5 @@ frontend/dist
 
 # experiments, not part of the live app
 results/moneydata_experiments
+results/accuracy_experiments
+results/accuracy_experiments.json

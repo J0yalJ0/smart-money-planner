@@ -1,0 +1,66 @@
+{
+  "final": {
+    "weights": {
+      "A": 0,
+      "B_tfidf": 0.25,
+      "B_bilstm": 0.25,
+      "T1": 0.25,
+      "T2": 0.25,
+      "N2": 0
+    },
+    "lexicon_lambda": 0.0,
+    "val_macro_f1": 0.4303,
+    "val_accuracy": 0.4384
+  },
+  "beats_D_on_validation": true,
+  "finalists": {
+    "D (reference)": {
+      "weights": {
+        "A": 0.5,
+        "B_tfidf": 0.25,
+        "B_bilstm": 0.25
+      },
+      "lexicon_lambda": 0.0
+    },
+    "T1 best TF-IDF (MoneyData)": {
+      "weights": {
+        "T1": 1.0
+      },
+      "lexicon_lambda": 0.0
+    },
+    "T2 best TF-IDF (synthetic + MoneyData)": {
+      "weights": {
+        "T2": 1.0
+      },
+      "lexicon_lambda": 0.0
+    },
+    "N2 BiLSTM (synthetic + MoneyData)": {
+      "weights": {
+        "N2": 1.0
+      },
+      "lexicon_lambda": 0.0
+    },
+    "W best weighted ensemble": {
+      "weights": {
+        "A": 0,
+        "B_tfidf": 0.25,
+        "B_bilstm": 0.25,
+        "T1": 0.25,
+        "T2": 0.25,
+        "N2": 0
+      },
+      "lexicon_lambda": 0.0
+    },
+    "Selected (W + lexicon)": {
+      "weights": {
+        "A": 0,
+        "B_tfidf": 0.25,
+        "B_bilstm": 0.25,
+        "T1": 0.25,
+        "T2": 0.25,
+        "N2": 0
+      },
+      "lexicon_lambda": 0.0
+    }
+  }
+}
