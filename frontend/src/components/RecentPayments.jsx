@@ -21,6 +21,7 @@ export default function RecentPayments({ s, onCorrect, onDelete }) {
                     {s.categories.map((c) => <option key={c} value={c}>{c}</option>)}
                   </select>
                   <span>{p.corrected ? 'corrected by you' : `AI ${Math.round(p.confidence * 100)}%`}</span>
+                  {p.needs_check && !p.corrected && <span className="checktag">check</span>}
                 </div>
               </div>
               <span className={`amt ${p.category === 'Income' ? 'pos' : ''}`}>

@@ -8,7 +8,7 @@ const EXAMPLES = [
   ["SMITH'S CAFE DERRY", '6.80'],
 ]
 
-export default function AddPayment({ onAdd, busy }) {
+export default function AddPayment({ onAdd, busy, children }) {
   const [desc, setDesc] = useState('')
   const [amount, setAmount] = useState('')
   const [error, setError] = useState('')
@@ -49,6 +49,7 @@ export default function AddPayment({ onAdd, busy }) {
           </button>
         ))}
       </div>
+      {children}
     </section>
   )
 }

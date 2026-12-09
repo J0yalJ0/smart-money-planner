@@ -7,6 +7,7 @@ Endpoints
     GET    /api/state                 dashboard data (summary, budgets, recent payments)
     POST   /api/classify              categorise one line, without saving it
     POST   /api/payments              add a payment -> category + instant evaluation
+    POST   /api/upload                import a bank statement file (CSV or text)
     PATCH  /api/payments/{id}         correct a payment's category (saved for retraining)
     DELETE /api/payments/{id}         remove a payment
     PUT    /api/budgets               set monthly budgets per category
@@ -29,7 +30,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from backend import planner
+from backend import planner, statement
 from backend.predictor import CATEGORIES, Predictor
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -106,6 +107,11 @@ class NewPayment(Line):
     date: str | None = None          # ISO date; default = the planner's today
 
 
+class StatementFile(BaseModel):
+    filename: str = Field(default="statement.csv", max_length=200)
+    text: str = Field(min_length=1, max_length=2_000_000)
+
+
 class Correction(BaseModel):
     category: str
 
@@ -147,6 +153,59 @@ def add_payment(new: NewPayment):
             "state": dashboard(state)}
 
 
+@app.post("/api/upload")
+def upload_statement(file: StatementFile):
+    """Read every line of a statement, categorise it, and add it as a payment."""
+    rows, problems = statement.read_statement(file.text)
+    if not rows:
+        raise HTTPException(400, problems[0] if problems else "No payments found in the file.")
+    state = load_state()
+    today = today_of(state)
+    seen = {(p["date"], p["description"], p["amount"]) for p in state["payments"]}
+    latest = max(p["created"] for p in state["payments"]) if state["payments"] else ""
+    added, duplicates, unsure = [], 0, 0
+    for i, r in enumerate(rows):
+        day = (r["date"] or today).isoformat()
+        if (day, r["description"], r["amount"]) in seen:
+            duplicates += 1
+            continue
+        seen.add((day, r["description"], r["amount"]))
+        pred = model.predict(r["description"])
+        category = pred["category"]
+        # The statement says money came in: count it as income, not as spending
+        # (salary, transfers, refunds).
+        if r["direction"] == "in":
+            category = "Income"
+        first, second = pred["top"][0]["prob"], pred["top"][1]["prob"]
+        needs_check = r["direction"] != "in" and (first < 0.5 or first - second < 0.3)
+        unsure += needs_check
+        created = datetime.now().isoformat(timespec="seconds") + f".{i:04d}"
+        added.append({
+            "id": uuid.uuid4().hex[:10], "description": r["description"],
+            "amount": r["amount"], "date": day, "category": category,
+            "confidence": pred["confidence"], "keywords": pred["keywords"],
+            "corrected": False, "needs_check": needs_check, "source": "statement",
+            "created": max(created, latest + "z") if latest else created,
+        })
+        latest = added[-1]["created"]
+    state["payments"].extend(added)
+    # Show the statement's month on the dashboard if it's from another month,
+    # and move "today" to its last day if the statement runs past it.
+    dated = [date.fromisoformat(p["date"]) for p in added]
+    if dated and (max(dated).replace(day=1) != today.replace(day=1) or max(dated) > today):
+        state["today"] = max(dated).isoformat()
+    save_state(state)
+    counts = {}
+    for p in added:
+        counts[p["category"]] = counts.get(p["category"], 0) + 1
+    return {
+        "filename": file.filename, "imported": len(added), "duplicates": duplicates,
+        "skipped": len([x for x in problems if x.startswith("Row")]),
+        "problems": problems[:5], "unsure": unsure, "by_category": counts,
+        "payments": added, "state": dashboard(state),
+    }
+
+
 @app.patch("/api/payments/{pid}")
 def correct_payment(pid: str, fix: Correction):
     if fix.category not in CATEGORIES:
@@ -156,6 +215,7 @@ def correct_payment(pid: str, fix: Correction):
         if p["id"] == pid:
             old = p["category"]
             p["category"], p["corrected"] = fix.category, True
+            p["needs_check"] = False
             save_state(state)
             # Keep corrections as new labelled data for future retraining.
             new_file = not FEEDBACK_FILE.exists()

@@ -11,6 +11,7 @@ import AiExplain from './components/AiExplain.jsx'
 import BudgetSettings from './components/BudgetSettings.jsx'
 import ModelResults from './components/ModelResults.jsx'
 import Hero from './components/Hero.jsx'
+import UploadStatement from './components/UploadStatement.jsx'
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
   'September', 'October', 'November', 'December']
@@ -44,6 +45,19 @@ export default function App() {
     setBusy(false)
     if (r) { setLast(r); setS(r.state); return true }
     return false
+  }
+  // Upload a statement: errors are shown inside the upload box, not as a banner.
+  const uploadStatement = async (filename, text) => {
+    setError('')
+    try {
+      const r = await api.upload(filename, text)
+      setS(r.state)
+      return r
+    } catch (e) {
+      return { error: e.message.includes('fetch') || e.message.includes('Failed')
+        ? 'Can’t reach the backend. Start it with: uvicorn backend.main:app --port 8000'
+        : e.message }
+    }
   }
   const update = (fn) => async (...args) => { const r = await run(() => fn(...args)); if (r) setS(r) }
   // User picks the category for the latest payment (low-confidence prompt).
@@ -93,7 +107,10 @@ export default function App() {
 
         <div className="columns">
           <div className="colmain">
-            <AddPayment onAdd={addPayment} busy={busy} />
+            <AddPayment onAdd={addPayment} busy={busy}>
+              <UploadStatement onUpload={uploadStatement} onCorrect={update(api.correct)}
+                categories={s.categories} />
+            </AddPayment>
             <Evaluation result={last} categories={s.categories} onPick={pickCategory} />
             <BudgetBars s={s} onEdit={() => setEditing(true)} />
             <ModelResults metrics={metrics} />

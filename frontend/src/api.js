@@ -31,6 +31,7 @@ async function call(path, options = {}) {
 export const api = {
   state: () => call('/state'),
   classify: (description) => call('/classify', { method: 'POST', body: { description } }),
+  upload: (filename, text) => call('/upload', { method: 'POST', body: { filename, text } }),
   addPayment: (description, amount) => call('/payments', { method: 'POST', body: { description, amount } }),
   correct: (id, category) => call(`/payments/${id}`, { method: 'PATCH', body: { category } }),
   remove: (id) => call(`/payments/${id}`, { method: 'DELETE' }),
